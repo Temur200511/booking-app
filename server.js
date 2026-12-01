@@ -1,5 +1,6 @@
 require('dotenv').config();
 const express = require('express');
+const cookieParser = require('cookie-parser');
 const servicesRouter = require('./routes/services');
 const authRouter = require('./routes/auth');
 
@@ -8,6 +9,8 @@ const PORT = process.env.PORT || 3000;
 
 // Parse JSON bodies; reject bodies larger than 10 KB
 app.use(express.json({ limit: '10kb' }));
+// Parse cookies so the JWT can be read from req.cookies.token
+app.use(cookieParser());
 
 app.get('/api/health', (req, res) => {
   res.status(200).json({ status: 'ok' });
