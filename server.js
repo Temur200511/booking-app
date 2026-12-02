@@ -2,6 +2,7 @@ require('dotenv').config();
 const express = require('express');
 const cookieParser = require('cookie-parser');
 const servicesRouter = require('./routes/services');
+const staffRouter = require('./routes/staff');
 const authRouter = require('./routes/auth');
 
 const app = express();
@@ -17,6 +18,7 @@ app.get('/api/health', (req, res) => {
 });
 
 app.use('/api/services', servicesRouter);
+app.use('/api/staff', staffRouter);
 app.use('/api/auth', authRouter);
 
 // Unknown API routes -> 404
