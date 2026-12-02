@@ -30,6 +30,11 @@ app.use((err, req, res, next) => {
   res.status(500).json({ error: 'Internal server error' });
 });
 
-app.listen(PORT, () => {
+// In Express 5 the callback also receives startup errors (e.g. port already in use)
+app.listen(PORT, (err) => {
+  if (err) {
+    console.error(`Failed to start server on port ${PORT}:`, err.code || err.message);
+    process.exit(1);
+  }
   console.log(`Server running on port ${PORT}`);
 });

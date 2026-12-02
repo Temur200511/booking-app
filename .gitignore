@@ -157,3 +157,4 @@ vite.config.ts.timestamp-*
 .nx/migrate-runs
 cookies.txt
 cookies-live.txt
+*cookies*.txt
