@@ -3,6 +3,7 @@ const express = require('express');
 const cookieParser = require('cookie-parser');
 const servicesRouter = require('./routes/services');
 const staffRouter = require('./routes/staff');
+const appointmentsRouter = require('./routes/appointments');
 const authRouter = require('./routes/auth');
 
 const app = express();
@@ -19,6 +20,7 @@ app.get('/api/health', (req, res) => {
 
 app.use('/api/services', servicesRouter);
 app.use('/api/staff', staffRouter);
+app.use('/api/appointments', appointmentsRouter);
 app.use('/api/auth', authRouter);
 
 // Unknown API routes -> 404
