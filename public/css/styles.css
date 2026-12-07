@@ -1,0 +1,18 @@
+/* Sticky footer layout */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+main {
+  flex: 1;
+}
+
+.hero-img {
+  max-width: 100%;
+  height: auto;
+}
+
+.slot-btn {
+  min-width: 5rem;
+}

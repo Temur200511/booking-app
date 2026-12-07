@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="hero-title">
+  <title id="hero-title">Scissors and comb illustration</title>
+  <rect width="400" height="300" rx="24" fill="#f1f3f9"/>
+  <circle cx="320" cy="70" r="40" fill="#dbe4ff"/>
+  <circle cx="70" cy="240" r="30" fill="#dbe4ff"/>
+  <g stroke="#212529" stroke-width="10" stroke-linecap="round" fill="none">
+    <circle cx="135" cy="205" r="28"/>
+    <circle cx="205" cy="225" r="28"/>
+    <line x1="155" y1="185" x2="290" y2="80"/>
+    <line x1="190" y1="200" x2="300" y2="110"/>
+  </g>
+  <circle cx="232" cy="150" r="7" fill="#0d6efd"/>
+  <g fill="#0d6efd">
+    <rect x="60" y="60" width="150" height="22" rx="6"/>
+    <rect x="70" y="82" width="6" height="30" rx="3"/>
+    <rect x="86" y="82" width="6" height="30" rx="3"/>
+    <rect x="102" y="82" width="6" height="30" rx="3"/>
+    <rect x="118" y="82" width="6" height="30" rx="3"/>
+    <rect x="134" y="82" width="6" height="30" rx="3"/>
+    <rect x="150" y="82" width="6" height="30" rx="3"/>
+    <rect x="166" y="82" width="6" height="30" rx="3"/>
+    <rect x="182" y="82" width="6" height="30" rx="3"/>
+  </g>
+</svg>
